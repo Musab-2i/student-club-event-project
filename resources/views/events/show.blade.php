@@ -1,7 +1,10 @@
 <x-layout>
     <x-slot:heading>تفاصيل الفعالية</x-slot:heading>
 
-    <div style="max-width: 600px; margin: 0 auto; padding: 30px; border: 1px solid #e5e7eb; border-radius: 12px; background: #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+    <div style="max-width: 600px;
+        margin: 0 auto; padding: 30px;
+        border: 1px solid #e5e7eb; border-radius: 12px;  
+        background: #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
         <h2 style="color: #1e3a8a; border-bottom: 2px solid #e5e7eb; padding-bottom: 15px; margin-top: 0;">{{ $event['title'] }}</h2>
 
         <p style="font-size: 1.1em; color: #374151;">📅 <strong>التاريخ:</strong> {{ $event['date'] }}</p>
