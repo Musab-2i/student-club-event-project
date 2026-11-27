@@ -1,3 +1,4 @@
+
 <x-layout>
     <x-slot:heading>تسجيل الاهتمام بفعالية</x-slot:heading>
 
